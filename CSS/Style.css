@@ -1,0 +1,344 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "League Spartan", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+.Header {
+  position: relative;
+  width: 60%;
+}
+.Header img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+/* left side Section */
+.Header .nav {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 50px;
+  left: 0;
+  width: 100%;
+}
+.Header .logo {
+  margin-right: 10px;
+  margin-left: 70px;
+}
+.Header .logo p {
+  font-size: 30px;
+  color: white;
+  cursor: pointer;
+}
+.Header .list ul {
+  display: flex;
+}
+.Header .list ul li {
+  list-style: none;
+  margin-left: 60px;
+}
+.Header .list ul a {
+  text-decoration: none;
+  color: white;
+}
+.Header .list ul a:hover {
+  text-decoration: underline;
+}
+/* Left Side */
+.container {
+  display: flex;
+  gap: 0;
+}
+
+/* Slider Section */
+.container .slider {
+  position: relative;
+}
+.container .slider-section {
+  position: relative;
+  width: 40%;
+  margin-right: 70px;
+  margin-left: 70px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 650px;
+}
+.container .slider-section .slider {
+  position: relative;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.Header .buttons {
+  position: absolute;
+  /* right: -1%; */
+  left: 100%;
+  bottom: 0px;
+  width: 160px;
+  height: 80px;
+  background: black;
+  display: flex;
+  z-index: 10;
+}
+
+.Header .buttons button {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: white;
+  font-size: 35px;
+  cursor: pointer;
+  z-index: 11;
+}
+.Header .buttons button:hover {
+  background: #444;
+}
+.container .slider-section .slider h3 {
+  font-size: 65px;
+  margin-bottom: 35px;
+}
+.container .slider-section .slider p {
+  opacity: 0.5;
+  margin-bottom: 35px;
+  line-height: 25px;
+  font-size: 22px;
+}
+.container .slider-section .slider a {
+  text-decoration: none;
+  color: black;
+  font-size: 25px;
+  letter-spacing: 7px;
+}
+.container .slider-section .slider a:hover {
+  color: #444;
+}
+.Header .burger-icon {
+  display: none;
+}
+/* Slider Section */
+/* Footer start */
+.footer {
+  display: flex;
+}
+.footer .text {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+
+  margin-left: 50px;
+  margin-right: 50px;
+}
+.footer .text h5 {
+  font-size: 20px;
+  letter-spacing: 6px;
+  margin-bottom: 18px;
+}
+.footer .text p {
+  font-size: 18px;
+  line-height: 20px;
+  opacity: 0.5;
+}
+.footer img {
+  width: 100%;
+}
+
+/* Footer end */
+@media (max-width: 440px) {
+  .container {
+    flex-direction: column;
+  }
+  .Header {
+    width: 100%;
+    position: relative;
+  }
+  .Header .nav {
+    top: 25px;
+  }
+  .Header .nav .logo {
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-left: 40px;
+  }
+  .Header .nav .logo p {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .Header .burger-icon {
+    display: block;
+    cursor: pointer;
+    color: white;
+    font-size: 20px;
+  }
+  .Header .burger-icon {
+    display: block;
+    cursor: pointer;
+    color: white;
+    font-size: 20px;
+  }
+  .Header .list {
+    display: none;
+  }
+  .Header .list.open {
+    background-color: #111419;
+    padding: 10px;
+    display: block;
+    position: absolute;
+    top: 45px;
+    left: -45px;
+    width: fit-content;
+    border-radius: 4px;
+    text-align: center;
+  }
+  .Header .list.open ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .container .slider-section {
+    width: 100%;
+    display: flex;
+    margin: 0;
+    height: auto;
+    padding: 60px 35px;
+  }
+
+  .container .slider-section .slider h3 {
+    font-size: 40px;
+  }
+  .container .slider-section .slider p {
+    font-size: 22px;
+  }
+  .Header .buttons {
+    position: absolute;
+    left: auto;
+    right: 0;
+    bottom: 0;
+
+    width: 112px;
+    height: 56px;
+    display: flex;
+  }
+  .footer {
+    display: block;
+  }
+  .footer .text {
+    margin: 45px;
+  }
+}
+@media (min-width: 441px) and (max-width: 990px) {
+  .container {
+    flex-direction: column;
+  }
+  .Header {
+    width: 100%;
+    position: relative;
+  }
+  .Header .nav {
+    top: 25px;
+  }
+  .Header .nav .logo {
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-left: 40px;
+  }
+  .Header .nav .logo p {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  .Header .burger-icon {
+    display: block;
+    cursor: pointer;
+    color: white;
+    font-size: 20px;
+  }
+  .Header .list {
+    display: none;
+  }
+  .Header .list.open {
+    background-color: #111419;
+    padding: 10px;
+    display: block;
+    position: absolute;
+    top: 45px;
+    left: -45px;
+    width: fit-content;
+    border-radius: 4px;
+    text-align: center;
+  }
+  .Header .list.open ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .container .slider-section {
+    width: 100%;
+    display: flex;
+    margin: 0;
+    height: auto;
+    padding: 60px 35px;
+  }
+
+  .container .slider-section .slider h3 {
+    font-size: 45px;
+  }
+  .container .slider-section .slider p {
+    font-size: 22px;
+    line-height: 35px;
+  }
+  .Header .buttons {
+    position: absolute;
+    left: auto;
+    right: 0;
+    bottom: 0;
+
+    width: 150px;
+    height: 65px;
+    display: flex;
+  }
+  .footer {
+    display: block;
+  }
+  .footer .text {
+    margin: 45px;
+  }
+  .footer .text h5 {
+    font-size: 35px;
+  }
+  .footer .text p {
+    font-size: 20px;
+    line-height: 35px;
+  }
+}
+@media (min-width: 991px) and (max-width: 1280px) {
+  .container .slider-section .slider h3 {
+    font-size: 45px;
+    margin-bottom: 35px;
+  }
+  .container .slider-section .slider p {
+    opacity: 0.5;
+    margin-bottom: 35px;
+    line-height: 25px;
+    font-size: 18px;
+  }
+  .footer img {
+    width: 30%;
+    height: 300px;
+    object-fit: cover;
+  }
+}
